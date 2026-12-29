@@ -1,0 +1,64 @@
+{
+  "crossover_chars": 2404,
+  "first_profitable_profile": {
+    "candidate_serialized_chars": 8143,
+    "characters_saved": 239,
+    "edit_file_serialized_chars": 8382,
+    "normalized_function_chars": 2404,
+    "note_lines": 32
+  },
+  "method": "actual serialized google.genai FunctionCall and FunctionResponse payloads from pinned SDK wrapper calls; includes read_file sizing read in both workflows",
+  "profiles": [
+    {
+      "candidate_serialized_chars": 3475,
+      "characters_saved": -2126,
+      "edit_file_serialized_chars": 1349,
+      "normalized_function_chars": 101,
+      "note_lines": 0
+    },
+    {
+      "candidate_serialized_chars": 4055,
+      "characters_saved": -1833,
+      "edit_file_serialized_chars": 2222,
+      "normalized_function_chars": 388,
+      "note_lines": 4
+    },
+    {
+      "candidate_serialized_chars": 4639,
+      "characters_saved": -1537,
+      "edit_file_serialized_chars": 3102,
+      "normalized_function_chars": 676,
+      "note_lines": 8
+    },
+    {
+      "candidate_serialized_chars": 5807,
+      "characters_saved": -945,
+      "edit_file_serialized_chars": 4862,
+      "normalized_function_chars": 1252,
+      "note_lines": 16
+    },
+    {
+      "candidate_serialized_chars": 6975,
+      "characters_saved": -353,
+      "edit_file_serialized_chars": 6622,
+      "normalized_function_chars": 1828,
+      "note_lines": 24
+    },
+    {
+      "candidate_serialized_chars": 8143,
+      "characters_saved": 239,
+      "edit_file_serialized_chars": 8382,
+      "normalized_function_chars": 2404,
+      "note_lines": 32
+    },
+    {
+      "candidate_serialized_chars": 9603,
+      "characters_saved": 979,
+      "edit_file_serialized_chars": 10582,
+      "normalized_function_chars": 3124,
+      "note_lines": 42
+    }
+  ],
+  "real_model_calls": 0,
+  "status": "passed"
+}

@@ -1,0 +1,8 @@
+# NOTICE
+
+The retained public static material contains no separate `NOTICE` file and no embedded copyright notice. Source attribution for this reconstruction is recorded in `ATTRIBUTION.md`:
+
+- flexonafft, public Gemma 4 budget-aware coding agent V10 notebook
+- https://www.kaggle.com/code/flexonafft/gemma-4-budget-aware-coding-agent-v2?scriptVersionId=357955943
+
+The public reference is identified as Apache-2.0. The complete license text is provided in `LICENSE-APACHE-2.0.txt` beside (not inside) the exact four-member SDK `submission.zip`.

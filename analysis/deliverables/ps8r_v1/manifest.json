@@ -1,0 +1,40 @@
+{
+  "parent_zip_sha256": "e07535bdf469e399c80f0c7d846b55fcd763186760f0ac5072aa4ee61a8277c5",
+  "candidate_zip_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+  "candidate_zip_bytes": 6850,
+  "members": [
+    {
+      "path": "agent.yaml",
+      "parent_sha256": "6228a089d470f93bceba5de9ffbaaced3b85de90e722da371a5b7cd569b52d91",
+      "candidate_sha256": "6228a089d470f93bceba5de9ffbaaced3b85de90e722da371a5b7cd569b52d91",
+      "bytes": 347,
+      "crc32": "806dd73e",
+      "unchanged": true
+    },
+    {
+      "path": "configs/sampling.yaml",
+      "parent_sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "candidate_sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "bytes": 119,
+      "crc32": "1267c03d",
+      "unchanged": true
+    },
+    {
+      "path": "eval_config.yaml",
+      "parent_sha256": "48b759335962c9b180ed2b09e49e5ff1f2b4cfa4250f36a9afc8a8ff6f1f33f0",
+      "candidate_sha256": "48b759335962c9b180ed2b09e49e5ff1f2b4cfa4250f36a9afc8a8ff6f1f33f0",
+      "bytes": 93,
+      "crc32": "432afdbc",
+      "unchanged": true
+    },
+    {
+      "path": "prompts/system.md",
+      "parent_sha256": "02f5e202b2649305cc5bcc9f9734a0a0b6ad35d094bac1e872f57c12907af361",
+      "candidate_sha256": "9eb08aa1abee4d3f3ce81aeef11fe8cfd5f6fb83759671b2f240f18dcaba907c",
+      "bytes": 5837,
+      "crc32": "c10e1ed4",
+      "unchanged": false
+    }
+  ],
+  "modifications": "only root prompt stop paragraph; see prompt.diff"
+}

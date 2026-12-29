@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "rows": [
+    {
+      "arm": "parent",
+      "case_id": "toy_first",
+      "status": "agent_failure"
+    },
+    {
+      "arm": "parent",
+      "case_id": "toy_second",
+      "status": "resolved"
+    },
+    {
+      "arm": "eq5",
+      "case_id": "toy_first",
+      "status": "agent_failure"
+    },
+    {
+      "arm": "eq5",
+      "case_id": "toy_second",
+      "status": "resolved"
+    }
+  ],
+  "native_verify_calls": 2,
+  "pair": {
+    "valid_pairs": 2,
+    "added": 0,
+    "lost": 0,
+    "net": 0
+  },
+  "independent_scorer": true,
+  "real_model_calls": 0
+}

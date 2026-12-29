@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "archive_sha256": "abc1bbe8dfdc90c68a9850bf58bd02391d2f5834043c508699673bb53a77f4cf",
+  "parent_sha256": "e07535bdf469e399c80f0c7d846b55fcd763186760f0ac5072aa4ee61a8277c5",
+  "members": [
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md"
+  ],
+  "non_prompt_members_identical_to_parent": true,
+  "zip_reproducible_from_parent_metadata": true,
+  "prompt_code_fences_match_verification_source": true,
+  "current_exact_zip_full_sdk_runner": "passed; see full_sdk_validation.json",
+  "serialized_tool_cost_measurement": "passed; see cost_measurement.json",
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "limits_unchanged": {
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "max_turns": 80
+  },
+  "real_model_calls": 0,
+  "real_model_quality": "unmeasured"
+}

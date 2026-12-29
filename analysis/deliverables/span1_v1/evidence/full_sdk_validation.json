@@ -1,0 +1,79 @@
+{
+  "cases": [
+    {
+      "calls": [
+        "read_file",
+        "run_command",
+        "run_command",
+        "run_command",
+        "submit_patch"
+      ],
+      "case": "long_success",
+      "independent_replay": "git apply plus focused behavior assertions passed",
+      "patch_bytes": 3431,
+      "unrelated_code_preserved": true
+    },
+    {
+      "calls": [
+        "read_file",
+        "run_command",
+        "run_command",
+        "run_command"
+      ],
+      "case": "stale_no_write",
+      "stale_target_revision_rejected_without_write": true
+    },
+    {
+      "calls": [
+        "read_file",
+        "run_command"
+      ],
+      "case": "ambiguous_no_write",
+      "duplicate_qualified_symbol_rejected_without_write": true
+    },
+    {
+      "calls": [
+        "read_file",
+        "edit_file",
+        "run_command",
+        "submit_patch"
+      ],
+      "case": "short_edit_file",
+      "focused_behavior": "passed",
+      "native_edit_file_fast_path": true
+    }
+  ],
+  "limits": {
+    "max_stdout_chars": 5000,
+    "max_time_minutes": 8,
+    "max_tool_calls": 28,
+    "max_turns": 80
+  },
+  "model": "gemma-4-31b-it-qat-w4a16-ct",
+  "parent_and_package": {
+    "archive_sha256": "abc1bbe8dfdc90c68a9850bf58bd02391d2f5834043c508699673bb53a77f4cf",
+    "member_set": [
+      "agent.yaml",
+      "configs/sampling.yaml",
+      "eval_config.yaml",
+      "prompts/system.md"
+    ],
+    "non_prompt_members_identical_to_parent": true,
+    "parent_sha256": "e07535bdf469e399c80f0c7d846b55fcd763186760f0ac5072aa4ee61a8277c5",
+    "prompt_scripts_match_tested_scripts": true,
+    "status": "passed",
+    "zip_reproducible": true
+  },
+  "real_model_calls": 0,
+  "real_model_quality": "unmeasured",
+  "sdk": "pinned SWE-gemma source 0.2.11 + ADK installed in supplied offline image",
+  "status": "passed",
+  "tool_names": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ]
+}

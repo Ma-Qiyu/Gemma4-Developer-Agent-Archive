@@ -1,0 +1,42 @@
+{
+  "source": "flexonafft V10 static four-file extraction, cell_1_FILES",
+  "source_url": "https://www.kaggle.com/code/flexonafft/gemma-4-budget-aware-coding-agent-v2?scriptVersionId=357955943",
+  "reported_v10_zip_sha256": "6ff73d104725cc31deadd18787f3f55e5ce534889cec82387e3b280637d34887",
+  "members": {
+    "agent.yaml": {
+      "sha256": "680799291cc7d156d06fb7bfb5577f683ccc0d555b00e8ddb662d577f9bfa5e4",
+      "bytes": 314
+    },
+    "configs/sampling.yaml": {
+      "sha256": "571a934e89911734927533f1d36cbcc7b8d493592febe63b217e911cf7ed4926",
+      "bytes": 119
+    },
+    "eval_config.yaml": {
+      "sha256": "916cf6cb34a6cc3de39837fa72cac681599b9ac2a3ee0b893adadfd36474c531",
+      "bytes": 94
+    },
+    "prompts/system.md": {
+      "sha256": "7f8dde62578a247ffbfc1a519b712ae65849fcfae1ee70c49e0628cab74cbef6",
+      "bytes": 6323
+    }
+  },
+  "v10": {
+    "path": "analysis/experiments/final_push_20261119/v10/v10_rebuilt.zip",
+    "bytes": 3713,
+    "sha256": "6ff73d104725cc31deadd18787f3f55e5ce534889cec82387e3b280637d34887"
+  },
+  "v10e": {
+    "path": "analysis/deliverables/v10e_v1/submission.zip",
+    "bytes": 4009,
+    "sha256": "21b6cd580dec66a0da167417c956e758b6a6ca25b9b95c1da76775d89e331651"
+  },
+  "changed_members": [
+    "prompts/system.md"
+  ],
+  "archive_members": [
+    "agent.yaml",
+    "configs/sampling.yaml",
+    "eval_config.yaml",
+    "prompts/system.md"
+  ]
+}

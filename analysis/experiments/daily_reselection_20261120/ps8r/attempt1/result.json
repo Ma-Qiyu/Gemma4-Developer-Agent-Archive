@@ -1,0 +1,259 @@
+{
+  "status": "passed",
+  "stage": "complete",
+  "real_model_calls": 0,
+  "real_tasks": 0,
+  "network": "sandbox-exec deny network*",
+  "scripted_tool_actions": true,
+  "limits": "scripted model chooses actions; clock and some paid counts are injected; not evidence of model compliance",
+  "cases": [
+    {
+      "case": "normal_late",
+      "status": "passed",
+      "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+      "tool_sequence": [
+        "edit_file",
+        "run_command",
+        "get_status",
+        "run_command",
+        "submit_patch"
+      ],
+      "injected_elapsed_seconds": 245,
+      "injected_tool_calls_used": null,
+      "sdk_status_responses": {
+        "late_status": {
+          "tool_calls_remaining": 26,
+          "time_seconds_remaining": 234.99952129099984,
+          "agent_elapsed_seconds": 245.00047933403403
+        }
+      },
+      "focused_check_final_version": "passed",
+      "patch_submitted": true,
+      "patch_bytes": 206,
+      "final_production_sha256": "e5a9e2a8450f86510522a6af51177cd62ea70f2307159d159b7186f6a0053b5a",
+      "assertion_failure_repeated": false,
+      "new_evidence": false,
+      "script_driven_decision": true
+    },
+    {
+      "case": "trigger",
+      "status": "passed",
+      "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+      "tool_sequence": [
+        "edit_file",
+        "run_command",
+        "run_command",
+        "get_status",
+        "read_file",
+        "get_status",
+        "edit_file",
+        "run_command",
+        "run_command",
+        "submit_patch"
+      ],
+      "injected_elapsed_seconds": 245,
+      "injected_tool_calls_used": null,
+      "sdk_status_responses": {
+        "late_status": {
+          "tool_calls_remaining": 25,
+          "time_seconds_remaining": 234.99952570797177,
+          "agent_elapsed_seconds": 245.00047483399976
+        },
+        "after_read_status": {
+          "tool_calls_remaining": 24,
+          "time_seconds_remaining": 234.99039212497883,
+          "agent_elapsed_seconds": 245.00960833398858
+        }
+      },
+      "focused_check_final_version": "passed",
+      "patch_submitted": true,
+      "patch_bytes": 206,
+      "final_production_sha256": "e5a9e2a8450f86510522a6af51177cd62ea70f2307159d159b7186f6a0053b5a",
+      "assertion_failure_repeated": true,
+      "new_evidence": true,
+      "script_driven_decision": true
+    },
+    {
+      "case": "no_new_evidence",
+      "status": "passed",
+      "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+      "tool_sequence": [
+        "edit_file",
+        "run_command",
+        "run_command",
+        "get_status",
+        "read_file",
+        "get_status",
+        "run_command",
+        "submit_patch"
+      ],
+      "injected_elapsed_seconds": 245,
+      "injected_tool_calls_used": null,
+      "sdk_status_responses": {
+        "late_status": {
+          "tool_calls_remaining": 25,
+          "time_seconds_remaining": 234.9994999159826,
+          "agent_elapsed_seconds": 245.00050070899306
+        },
+        "after_read_status": {
+          "tool_calls_remaining": 24,
+          "time_seconds_remaining": 234.9904484580038,
+          "agent_elapsed_seconds": 245.00955199997406
+        }
+      },
+      "focused_check_final_version": "failed",
+      "patch_submitted": true,
+      "patch_bytes": 206,
+      "final_production_sha256": "dc3197fd816793516476b729eb8ea94041294738a7f4e7b18adfe5448a038edf",
+      "assertion_failure_repeated": true,
+      "new_evidence": false,
+      "script_driven_decision": true
+    },
+    {
+      "case": "calls_five",
+      "status": "passed",
+      "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+      "tool_sequence": [
+        "edit_file",
+        "run_command",
+        "run_command",
+        "get_status",
+        "read_file",
+        "get_status",
+        "edit_file",
+        "run_command",
+        "run_command",
+        "submit_patch"
+      ],
+      "injected_elapsed_seconds": 245,
+      "injected_tool_calls_used": 23,
+      "sdk_status_responses": {
+        "late_status": {
+          "tool_calls_remaining": 5,
+          "time_seconds_remaining": 234.99953020794783,
+          "agent_elapsed_seconds": 245.0004703340237
+        },
+        "after_read_status": {
+          "tool_calls_remaining": 4,
+          "time_seconds_remaining": 234.99111395794898,
+          "agent_elapsed_seconds": 245.00888654205482
+        }
+      },
+      "focused_check_final_version": "passed",
+      "patch_submitted": true,
+      "patch_bytes": 206,
+      "final_production_sha256": "e5a9e2a8450f86510522a6af51177cd62ea70f2307159d159b7186f6a0053b5a",
+      "assertion_failure_repeated": true,
+      "new_evidence": true,
+      "script_driven_decision": true
+    },
+    {
+      "case": "calls_four",
+      "status": "passed",
+      "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+      "tool_sequence": [
+        "edit_file",
+        "run_command",
+        "run_command",
+        "get_status",
+        "run_command",
+        "submit_patch"
+      ],
+      "injected_elapsed_seconds": 245,
+      "injected_tool_calls_used": 24,
+      "sdk_status_responses": {
+        "late_status": {
+          "tool_calls_remaining": 4,
+          "time_seconds_remaining": 234.99951324996073,
+          "agent_elapsed_seconds": 245.00048712501302
+        }
+      },
+      "focused_check_final_version": "failed",
+      "patch_submitted": true,
+      "patch_bytes": 206,
+      "final_production_sha256": "dc3197fd816793516476b729eb8ea94041294738a7f4e7b18adfe5448a038edf",
+      "assertion_failure_repeated": true,
+      "new_evidence": false,
+      "script_driven_decision": true
+    },
+    {
+      "case": "time_reserve",
+      "status": "passed",
+      "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+      "tool_sequence": [
+        "edit_file",
+        "run_command",
+        "run_command",
+        "get_status",
+        "run_command",
+        "submit_patch"
+      ],
+      "injected_elapsed_seconds": 407,
+      "injected_tool_calls_used": null,
+      "sdk_status_responses": {
+        "late_status": {
+          "tool_calls_remaining": 25,
+          "time_seconds_remaining": 72.99952516698977,
+          "agent_elapsed_seconds": 407.0004752500099
+        }
+      },
+      "focused_check_final_version": "failed",
+      "patch_submitted": true,
+      "patch_bytes": 206,
+      "final_production_sha256": "dc3197fd816793516476b729eb8ea94041294738a7f4e7b18adfe5448a038edf",
+      "assertion_failure_repeated": true,
+      "new_evidence": false,
+      "script_driven_decision": true
+    },
+    {
+      "case": "no_edit",
+      "status": "passed",
+      "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+      "tool_sequence": [
+        "run_command",
+        "run_command",
+        "get_status",
+        "run_command",
+        "submit_patch"
+      ],
+      "injected_elapsed_seconds": 245,
+      "injected_tool_calls_used": null,
+      "sdk_status_responses": {
+        "late_status": {
+          "tool_calls_remaining": 26,
+          "time_seconds_remaining": 234.99958716600668,
+          "agent_elapsed_seconds": 245.00041325000348
+        }
+      },
+      "focused_check_final_version": "failed",
+      "patch_submitted": true,
+      "patch_bytes": 0,
+      "final_production_sha256": "1d52bd1e648a3b2fbfb50b5566a5beb748938bb9c753015ca2e79cf2486cb341",
+      "assertion_failure_repeated": true,
+      "new_evidence": false,
+      "script_driven_decision": true
+    }
+  ],
+  "network_denial_verified": true,
+  "package_sha256": "26980cb0b24c8c661ae228b1697c1ffc011f6abd60e888f6fc3d82ae3592203c",
+  "evaluation": {
+    "timeout_seconds": 60,
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "max_turns": 80
+  },
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "sdk_versions": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "google-adk": "1.36.1"
+  },
+  "elapsed_seconds": 10.433
+}

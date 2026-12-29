@@ -1,0 +1,123 @@
+{
+  "sha256": "a3ac0b084c330f6005732a08b8dd1c14896319f1016435fe7d58730e1eb1b1ca",
+  "network_denied": true,
+  "real_model_calls": 0,
+  "evaluation": {
+    "timeout_seconds": 60,
+    "max_tool_calls": 28,
+    "max_time_minutes": 8,
+    "max_turns": 80
+  },
+  "cases": {
+    "independent_counterexample_correction": {
+      "status": "passed",
+      "model_requests": 7,
+      "tool_calls_in_order": [
+        "read_file",
+        "edit_file",
+        "run_command",
+        "edit_file",
+        "run_command",
+        "submit_patch"
+      ],
+      "counted_tool_calls": 5,
+      "observed": [
+        {
+          "kind": "read",
+          "status": "ok"
+        },
+        {
+          "kind": "edit",
+          "status": "ok"
+        },
+        {
+          "kind": "reject",
+          "status": "error",
+          "marker": "EQ1_COMPARE_REJECT"
+        },
+        {
+          "kind": "edit",
+          "status": "ok"
+        },
+        {
+          "kind": "accept",
+          "status": "ok",
+          "marker": "EQ1_COMPARE_ACCEPT"
+        },
+        {
+          "kind": "submit",
+          "status": "ok",
+          "patch_size": 291
+        }
+      ],
+      "final_seen": true,
+      "final_text": ""
+    },
+    "no_equivalence_fast": {
+      "status": "passed",
+      "model_requests": 5,
+      "tool_calls_in_order": [
+        "read_file",
+        "edit_file",
+        "run_command",
+        "submit_patch"
+      ],
+      "counted_tool_calls": 3,
+      "observed": [
+        {
+          "kind": "read",
+          "status": "ok"
+        },
+        {
+          "kind": "edit",
+          "status": "ok"
+        },
+        {
+          "kind": "fast",
+          "status": "ok",
+          "no_comparison": true
+        },
+        {
+          "kind": "submit",
+          "status": "ok",
+          "patch_size": 299
+        }
+      ],
+      "final_seen": true,
+      "final_text": ""
+    },
+    "shared_fault_guard": {
+      "status": "passed",
+      "model_requests": 5,
+      "tool_calls_in_order": [
+        "read_file",
+        "edit_file",
+        "run_command",
+        "submit_patch"
+      ],
+      "counted_tool_calls": 3,
+      "observed": [
+        {
+          "kind": "read",
+          "status": "ok"
+        },
+        {
+          "kind": "edit",
+          "status": "ok"
+        },
+        {
+          "kind": "fast",
+          "status": "ok",
+          "no_comparison": true
+        },
+        {
+          "kind": "submit",
+          "status": "ok",
+          "patch_size": 239
+        }
+      ],
+      "final_seen": true,
+      "final_text": ""
+    }
+  }
+}

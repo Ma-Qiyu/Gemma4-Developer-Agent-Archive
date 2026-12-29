@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "real_sdk": true,
+  "model": "scripted",
+  "real_model_calls": 0,
+  "rows": 4,
+  "arms": [
+    "parent",
+    "eq5"
+  ],
+  "cancelled_each": true,
+  "continued_each": true,
+  "verification_path_adoption": "unknown",
+  "editable_routes": {
+    "toy_first": "pep517",
+    "toy_second": "prebuilt"
+  },
+  "timer_inputs": [
+    {
+      "arm": "parent",
+      "case": "toy_first",
+      "guardian": 480,
+      "context_budget": 480.0,
+      "native_deadline": 480,
+      "injected_test_deadline": 2.0,
+      "sdk_timeout": 480,
+      "model_timer": 480
+    },
+    {
+      "arm": "parent",
+      "case": "toy_second",
+      "guardian": 480,
+      "context_budget": 480.0,
+      "native_deadline": 480,
+      "injected_test_deadline": null,
+      "sdk_timeout": 480,
+      "model_timer": 480
+    },
+    {
+      "arm": "eq5",
+      "case": "toy_first",
+      "guardian": 300,
+      "context_budget": 300.0,
+      "native_deadline": 300,
+      "injected_test_deadline": 2.0,
+      "sdk_timeout": 300,
+      "model_timer": 300
+    },
+    {
+      "arm": "eq5",
+      "case": "toy_second",
+      "guardian": 300,
+      "context_budget": 300.0,
+      "native_deadline": 300,
+      "injected_test_deadline": null,
+      "sdk_timeout": 300,
+      "model_timer": 300
+    }
+  ],
+  "worker_sha256": "a0a792f4e17e67476f7a70c002bb947c340dd1f943ee9b81c02dee15867ade20",
+  "bundle_sha256": "3a1262d3e539ecec7f29ec9fe98b923d44e0d832f38f5cc4d6cd3b0df4786ca2"
+}

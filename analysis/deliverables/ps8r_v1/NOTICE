@@ -1,0 +1,6 @@
+# NOTICE
+
+PS8R is derived from Patchsmith V7 by Hanif Noer Rofiq:
+https://www.kaggle.com/code/hanifnoerrofiq/patchsmith-gemma-4-developer-agent?scriptVersionId=367075459
+
+The public notebook version declares the Apache License 2.0. The obtained four-file parent archive contains no separate NOTICE file. PS8R changes the root system prompt, as identified in prompt.diff. The complete Apache License 2.0 text and source details are provided beside the exact four-file submission ZIP.
